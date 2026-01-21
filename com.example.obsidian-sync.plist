@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- ⚠️ 修改 Label 为你的标识符 -->
+    <key>Label</key>
+    <string>com.yourname.obsidian-sync</string>
+
+    <key>Program</key>
+    <!-- ⚠️ 修改为你的脚本路径 -->
+    <string>/Users/yourname/.obsidian-sync.sh</string>
+
+    <!-- 每 180 秒（3 分钟）执行一次 -->
+    <key>StartInterval</key>
+    <integer>180</integer>
+
+    <!-- 开机或加载时立即执行一次 -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- 日志路径 -->
+    <key>StandardOutPath</key>
+    <string>/Users/yourname/.obsidian-sync.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/yourname/.obsidian-sync-error.log</string>
+
+    <!-- 监控目录变化（可选） -->
+    <!-- ⚠️ 修改为你的 Obsidian 仓库路径 -->
+    <key>WatchPaths</key>
+    <array>
+        <string>/Users/yourname/Documents/obsidian-vault</string>
+    </array>
+
+    <!-- 环境变量 -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/local/sbin:/usr/sbin:/sbin</string>
+    </dict>
+</dict>
+</plist>
